@@ -1,0 +1,174 @@
+.menu-container {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+  }
+  
+  .menu-hero {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 35px;
+    border-radius: 24px;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  .menu-hero h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2.4rem;
+    margin: 0 0 10px 0;
+  }
+  
+  .menu-hero p {
+    color: #cbd5e1;
+    font-size: 1rem;
+    margin: 0;
+  }
+  
+  .category-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  .glass-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background: rgba(14, 116, 144, 0.45) !important;
+    color: #ffffff !important;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 14px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+    letter-spacing: -0.01em;
+    box-sizing: border-box;
+  }
+  
+  /* Transformed into a single-row horizontal scrolling runway */
+  .menu-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    gap: 25px;
+    width: 100%;
+    padding: 15px 5px;
+    overflow-x: auto; /* Enables horizontal scrollbar navigation */
+    overflow-y: hidden;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    
+    /* Custom scrollbar properties for modern web browsers */
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  }
+  
+  /* Styled scrollbar rails for Chrome, Safari, and Edge engines */
+  .menu-grid::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .menu-grid::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .menu-grid::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+  }
+  
+  .menu-grid::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  .menu-card {
+    background: rgba(15, 23, 42, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    
+    /* Locked width limits to prevent cards from squeezing inside the row strip */
+    width: 280px !important;
+    min-width: 280px !important;
+    flex-shrink: 0; /* Prevents cards from condensing down */
+    min-height: 440px;
+    
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    will-change: transform;
+  }
+  
+  .menu-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(15, 23, 42, 0.45);
+  }
+  
+  .menu-img-box {
+    width: 100%;
+    max-width: 180px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    box-sizing: border-box;
+    contain: paint;
+  }
+  
+  .menu-item-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: translateZ(0);
+  }
+  
+  .menu-card-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-grow: 1;
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .menu-card-bottom h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 0 10px 0;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .menu-card-bottom p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 240px;
+  }
+  

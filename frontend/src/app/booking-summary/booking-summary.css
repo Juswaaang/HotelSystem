@@ -1,0 +1,76 @@
+.summary-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.summary-card-body {
+  padding: 5px 0;
+}
+
+.empty-summary-text {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.invoice-data-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.invoice-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.invoice-row span {
+  color: #94a3b8;
+}
+
+.invoice-row strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.invoice-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 8px 0;
+}
+
+.total-row {
+  font-size: 1.1rem;
+}
+
+.glowing-total {
+  color: #2dd4bf !important;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(45, 212, 191, 0.2);
+}
+
+.confirm-order-btn {
+  width: 100%;
+  background: #fbbf24;
+  color: #0f172a;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.15);
+}
+
+.confirm-order-btn:hover {
+  background: #f59e0b;
+  transform: translateY(-1px);
+}

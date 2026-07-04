@@ -1,0 +1,77 @@
+.stay-layout-wrapper {
+  padding: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.catalog-side-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.hero-banner {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 20px;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-family: 'Georgia', serif;
+  font-size: 2.2rem;
+  margin: 0 0 10px 0;
+}
+
+.hero-banner p {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.category-block {
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+.category-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 14px 20px;
+  margin: 0 auto 30px auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  letter-spacing: -0.01em;
+  box-sizing: border-box;
+}
+
+.rooms-row-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 100%;
+  align-items: stretch;
+  box-sizing: border-box;
+}
